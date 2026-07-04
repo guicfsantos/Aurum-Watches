@@ -1,0 +1,144 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: #081f52;
+    color: white;
+}
+
+header{
+    align-items: center;
+    display: grid;
+    justify-items: center;
+    grid-template-columns: 250px 1fr;
+    border-bottom: solid white;
+}
+
+header ul{
+    display: flex;
+    gap: 90px;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+}
+
+header a:hover{
+    color: #d4af37;
+}
+
+.relogios{
+    font-weight: 900;
+}
+
+header a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.logo img{
+    width: 180px;
+}
+
+.catalogo-main {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 40px;
+    padding: 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.destaque-lateral h1 {
+    color: #d4af37;
+    font-size: 32px;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+.card-destaque img {
+    width: 100%;
+    height: 480px; 
+    object-fit: cover;
+    border-radius: 2px;
+}
+
+
+.grid-produtos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px 20px; 
+    align-content: flex-start;
+    margin-top: 65px; 
+}
+
+.card-produto {
+    display: flex;
+    flex-direction: column;
+}
+
+.card-produto img {
+    width: 100%;
+    height: 225px;
+    object-fit: cover;
+    border-radius: 2px;
+    margin-bottom: 10px;
+}
+
+.info-produto h3 {
+    font-size: 14px;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 5px;
+    line-height: 1.3;
+}
+
+.preco {
+    color: #d4af37;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+footer{
+    display: grid;
+    grid-template-columns: 220px 1fr 1fr 1fr;
+    padding: 25px 40px;
+    background: #081f52;
+    border-top: solid white;
+    border-bottom:1px solid rgba(255,255,255,.3);
+}
+
+.logo-footer {
+  width: 200px;
+  height: 200px;
+  overflow: hidden;
+}
+
+.logo-footer img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+}
+
+footer h3{
+    color:#d4af37;
+    margin-bottom:15px;
+    font-size:24px;
+}
+
+footer p{
+    margin-bottom:12px;
+    font-size:18px;
+}
+
+.copyright{
+    background:#081f52;
+    text-align:center;
+    padding:10px;
+    font-size:13px;
+    border-top:1px solid rgba(255,255,255,.3);
+}

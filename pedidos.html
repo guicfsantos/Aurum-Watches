@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho</title>
+    <link rel="stylesheet" href="pedidos.css">
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><img src="imagens/logo.png" alt=""></div>
+        <nav>
+        <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre nós</a></li>
+        <li><a href="relogios.html">Relógios</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+        <li>
+                    <a href="busca.html">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        Buscar
+                    </a>
+                </li>
+
+                <li class="carrinho">
+                    <a href="pedidos.html">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </a>
+                </li>
+    </ul>
+    </nav>
+    </header>
+
+<main class="carrinho-main">
+        <div class="tabela-carrinho">
+            <div class="cabecalho-tabela">
+                <span>PRODUTO</span>
+                <span class="text-center">QUANTIDADE</span>
+                <span class="text-right">PREÇO</span>
+                <span class="text-right">TOTAL</span>
+            </div>
+
+            <div class="linha-produto">
+                <div class="produto-detalhe"><a href="produto.html">
+                    <img src="imagens/relogio3.png" alt="Rolex GMT-Master vintage">
+                    <h3>Rolex GMT-Master vintage</h3></a>
+                </div>
+                <div class="seletor-qtd-carrinho">
+                    <button>-</button>
+                    <input type="text" value="1" readonly>
+                    <button>+</button>
+                </div>
+                <span class="preco-unitario text-right">R$ 98.120,00</span>
+                <span class="preco-total text-right">R$ 98.120,00</span>
+                <button class="btn-remover"><i class="fa-solid fa-trash"></i></button>
+            </div>
+
+            <div class="linha-produto">
+                <div class="produto-detalhe"><a href="produto.html">
+                    <img src="imagens/relogio2.png" alt="Rolex Day-Date">
+                    <h3>Rolex Day-Date</h3></a>
+                </div>
+                <div class="seletor-qtd-carrinho">
+                    <button>-</button>
+                    <input type="text" value="1" readonly>
+                    <button>+</button>
+                </div>
+                <span class="preco-unitario text-right">R$ 802.200,00</span>
+                <span class="preco-total text-right">R$ 802.200,00</span>
+                <button class="btn-remover"><i class="fa-solid fa-trash"></i></button>
+            </div>
+        </div>
+
+        <div class="carrinho-resumo-bloco">
+            <div class="cupom-container">
+                <label>CUPOM DE DESCONTO</label>
+                <div class="cupom-form">
+                    <input type="text" placeholder="Digite seu cupom">
+                    <button type="button">APLICAR</button>
+                </div>
+                <a href="relogios.html" class="btn-continuar">CONTINUAR COMPRANDO</a>
+            </div>
+
+            <div class="resumo-divisor"></div>
+
+            <div class="valores-finais">
+                <div class="linha-resumo">
+                    <span>SUBTOTAL</span>
+                    <span>R$ 900.320,00</span>
+                </div>
+                <div class="linha-resumo">
+                    <span>FRETE</span>
+                    <span class="frete-gratis">GRÁTIS</span>
+                </div>
+                <div class="linha-resumo total-geral">
+                    <span>TOTAL</span>
+                    <span>R$ 900.320,00</span>
+                </div>
+                <button type="button" class="btn-finalizar">FINALIZAR COMPRA</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+
+        <div class="logo-footer">
+
+            <img src="imagens/logo2.png" alt="Logo">
+
+        </div>
+
+        <div>
+
+            <h3>CANAIS OFICIAIS</h3>
+
+            <p>
+                <i class="fa-brands fa-instagram"></i>
+                Instagram
+            </p>
+
+            <p>
+                <i class="fa-brands fa-facebook-f"></i>
+                Facebook
+            </p>
+
+            <p>
+                <i class="fa-brands fa-youtube"></i>
+                Youtube
+            </p>
+
+        </div>
+
+        <div>
+
+            <h3>AJUDA</h3>
+
+            <p>Termos de Uso</p>
+
+            <p>Perguntas Frequentes</p>
+
+            <p>Política de Privacidade</p>
+
+        </div>
+
+        <div>
+
+            <h3>CONTATO</h3>
+
+            <p>
+                <i class="fa-solid fa-phone"></i>
+                (31) 99999-9999
+            </p>
+
+            <p>
+                <i class="fa-solid fa-envelope"></i>
+                contato@aurum.com
+            </p>
+
+            <p>
+                <i class="fa-solid fa-location-dot"></i>
+                Belo Horizonte - MG
+            </p>
+
+        </div>
+
+    </footer>
+
+    <div class="copyright">
+
+        ©2026 Aurum Watches. Todos os direitos reservados.
+
+    </div>
+    </body>
+</html>
